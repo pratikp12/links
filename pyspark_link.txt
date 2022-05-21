@@ -1,0 +1,35 @@
+SQL pankaj Manera ,ashpo ghosh,aamir ali ,sagar rathi
+
+spark sql problems - https://towardsdatascience.com/six-spark-exercises-to-rule-them-all-242445b24565
+https://jaceklaskowski.github.io/spark-workshop/exercises/
+
+scala interview quetions https://www.projectpro.io/article/scala-interview-questions-and-answers-for-spark-developers/302
+
+http://aperiodic.net/phil/scala/s-99/
+
+pyspark
+https://techninjahere.medium.com/top-15-books-every-data-engineer-should-know-bbcbbd45b4a5
+https://github.com/tirthajyoti/Spark-with-Python
+
+https://www.interviewbit.com/pyspark-interview-questions/
+
+https://www.projectpro.io/article/pyspark-interview-questions-and-answers/520
+
+https://github.com/XD-DENG/Spark-practice
+
+https://hkrtrainings.com/pyspark-interview-questions
+
+https://pawelwlodarski.gitbooks.io/workshops/content/spark_-_more_advanced_operations.html
+
+https://www.analyticsvidhya.com/blog/2016/10/using-pyspark-to-perform-transformations-and-actions-on-rdd/
+
+https://github.com/brenda6268/Big-Data-exercise/blob/master/big-data--fundamentals-pyspark/No17-RDD-to-DataFrame.py
+https://github.com/brenda6268/Big-Data-exercise
+
+https://databricks-prod-cloudfront.cloud.databricks.com/public/4027ec902e239c93eaaa8714f173bcfc/2799933550853697/1534680456626080/2202577924924539/latest.html
+https://pnavaro.github.io/big-data/15-PySpark.html
+
+https://towardsdatascience.com/a-project-driven-approach-to-learning-pyspark-4533c85f52b3
+https://github.com/AlexIoannides/pyspark-example-project
+https://github.com/spark-examples/spark-scala-examples
+https://www.kdnuggets.com/2019/06/scalable-python-code-pandas-udfs.html
